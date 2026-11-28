@@ -1,9 +1,15 @@
 {
- "last_updated": "2026-11-28T07:55:34.258724+00:00",
- "errors": {
-  "SEBI": "HTTPSConnectionPool(host='www.sebi.gov.in', port=443): Max retries exceeded with url: /sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0 (Caused by NameResolutionError(\"HTTPSConnection(host='www.sebi.gov.in', port=443): Failed to resolve 'www.sebi.gov.in' ([Errno -3] Temporary failure in name resolution)\"))"
- },
+ "last_updated": "2026-11-28T20:09:14.159635+00:00",
+ "errors": {},
  "circulars": [
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "FPI Participation in Exchange Traded Commodity Derivatives (ETCDs)",
+   "url": "https://www.sebi.gov.in/legal/circulars/nov-2026/fpi-participation-in-exchange-traded-commodity-derivatives-etcds-_105989.html",
+   "date": "2026-11-27",
+   "first_seen": "2026-11-28T20:09:14.159635+00:00"
+  },
   {
    "source": "RBI",
    "ref_no": null,
