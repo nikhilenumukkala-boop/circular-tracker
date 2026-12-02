@@ -1,7 +1,15 @@
 {
- "last_updated": "2026-12-01T02:13:40.887744+00:00",
+ "last_updated": "2026-12-02T02:41:01.922507+00:00",
  "errors": {},
  "circulars": [
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "Technology Governance framework of Subsidiaries of Market Infrastructure Institutions (MIIs)",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/technology-governance-framework-of-subsidiaries-of-market-infrastructure-institutions-miis-_99682.html",
+   "date": "2026-12-01",
+   "first_seen": "2026-12-02T02:41:01.922507+00:00"
+  },
   {
    "source": "RBI",
    "ref_no": "RBI/DOR/2026-27/319",
