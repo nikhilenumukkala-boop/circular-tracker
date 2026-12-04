@@ -1,7 +1,63 @@
 {
- "last_updated": "2026-12-03T07:29:58.788188+00:00",
+ "last_updated": "2026-12-04T07:57:51.654017+00:00",
  "errors": {},
  "circulars": [
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/323",
+   "title": "Standing Liquidity Facility for Primary Dealers",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13776&Mode=0",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04T07:57:51.654017+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/322",
+   "title": "Liquidity Adjustment Facility- Change in rates",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13775&Mode=0",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04T07:57:51.654017+00:00"
+  },
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "Review of Framework related to exit offer in case of change in sponsor for REITs​",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-04T07:57:51.654017+00:00"
+  },
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-04T07:57:51.654017+00:00"
+  },
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "Additional measures to strengthen Business Continuity Plan (BCP) and Disaster Recovery (DR) of Market Infrastructure Institutions (MIIs)",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-04T07:57:51.654017+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/DOR/2026-27/321",
+   "title": "Reserve Bank of India (Universal Banks – Licensing) Amendment Guidelines, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13774&Mode=0",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-04T07:57:51.654017+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/320",
+   "title": "Risk Management and Inter-Bank Dealings - Foreign Exchange Risk Reserve (FERR) – Amendment",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13773&Mode=0",
+   "date": "2026-12-03",
+   "first_seen": "2026-12-04T07:57:51.654017+00:00"
+  },
   {
    "source": "SEBI",
    "ref_no": null,
