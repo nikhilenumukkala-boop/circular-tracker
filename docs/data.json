@@ -1,7 +1,31 @@
 {
- "last_updated": "2026-12-04T07:57:51.654017+00:00",
+ "last_updated": "2026-12-04T20:54:11.629956+00:00",
  "errors": {},
  "circulars": [
+  {
+   "source": "RBI",
+   "ref_no": null,
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13779&Mode=0",
+   "date": null,
+   "first_seen": "2026-12-04T20:54:11.629956+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/325",
+   "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13778&Mode=0",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04T20:54:11.629956+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/324",
+   "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13777&Mode=0",
+   "date": "2026-12-04",
+   "first_seen": "2026-12-04T20:54:11.629956+00:00"
+  },
   {
    "source": "RBI",
    "ref_no": "RBI/2026-27/323",
