@@ -1,8 +1,6 @@
 {
- "last_updated": "2026-12-08T02:05:15.879496+00:00",
- "errors": {
-  "RBI": "418 Client Error: Unknown Code for url: https://www.rbi.org.in/notifications_rss.xml"
- },
+ "last_updated": "2026-12-08T18:34:02.303023+00:00",
+ "errors": {},
  "circulars": [
   {
    "source": "RBI",
@@ -13635,6 +13633,14 @@
    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11715&Mode=0",
    "date": "2019-10-25",
    "first_seen": "2026-07-15T11:55:44.000951+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": null,
+   "title": "Foreign Exchange Management (Debt Instruments) (Fifth Amendment) Regulations, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13780&Mode=0",
+   "date": "2019-10-17",
+   "first_seen": "2026-12-08T18:34:02.303023+00:00"
   },
   {
    "source": "RBI",
