@@ -1,6 +1,8 @@
 {
- "last_updated": "2026-12-07T08:19:47.186303+00:00",
- "errors": {},
+ "last_updated": "2026-12-08T02:05:15.879496+00:00",
+ "errors": {
+  "RBI": "418 Client Error: Unknown Code for url: https://www.rbi.org.in/notifications_rss.xml"
+ },
  "circulars": [
   {
    "source": "RBI",
