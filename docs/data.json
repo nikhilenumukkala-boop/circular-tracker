@@ -1,7 +1,15 @@
 {
- "last_updated": "2026-12-08T18:34:02.303023+00:00",
+ "last_updated": "2026-12-09T11:30:15.918943+00:00",
  "errors": {},
  "circulars": [
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "Extension of timelines for compliance with the implementation of Separate Business Unit and the revised Half Yearly Report submission.",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/extension-of-timelines-for-compliance-with-the-implementation-of-separate-business-unit-and-the-revised-half-yearly-report-submission-_106170.html",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-09T11:30:15.918943+00:00"
+  },
   {
    "source": "RBI",
    "ref_no": null,
