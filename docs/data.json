@@ -1,6 +1,8 @@
 {
- "last_updated": "2026-12-09T11:30:15.918943+00:00",
- "errors": {},
+ "last_updated": "2026-12-10T03:10:38.661260+00:00",
+ "errors": {
+  "SEBI": "404 Client Error: 404 for url: https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0"
+ },
  "circulars": [
   {
    "source": "SEBI",
