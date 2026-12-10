@@ -1,9 +1,47 @@
 {
- "last_updated": "2026-12-10T03:10:38.661260+00:00",
- "errors": {
-  "SEBI": "404 Client Error: 404 for url: https://www.sebi.gov.in/sebiweb/home/HomeAction.do?doListing=yes&sid=1&ssid=7&smid=0"
- },
+ "last_updated": "2026-12-10T22:52:17.040879+00:00",
+ "errors": {},
  "circulars": [
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/330",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13785&Mode=0",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T22:52:17.040879+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/329",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Credit Facilities) – Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13784&Mode=0",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T22:52:17.040879+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/328",
+   "title": "Reserve Bank of India (Rural Co-operative Banks - Concentration Risk Management) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13783&Mode=0",
+   "date": "2026-12-10",
+   "first_seen": "2026-12-10T22:52:17.040879+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": null,
+   "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13782&Mode=0",
+   "date": null,
+   "first_seen": "2026-12-10T22:52:17.040879+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/326",
+   "title": "Re-organisation of districts in the NCT of Delhi - Lead Bank responsibility - North East district",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13781&Mode=0",
+   "date": "2026-12-09",
+   "first_seen": "2026-12-10T22:52:17.040879+00:00"
+  },
   {
    "source": "SEBI",
    "ref_no": null,
