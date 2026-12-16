@@ -1,7 +1,15 @@
 {
- "last_updated": "2026-12-16T08:37:17.781679+00:00",
+ "last_updated": "2026-12-16T21:07:05.190584+00:00",
  "errors": {},
  "circulars": [
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "Framework for Electronic Gold Receipts and Standard Operating Procedures for providing Vaulting Services for bullion underlying the bullion related instruments",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
+   "date": "2026-12-16",
+   "first_seen": "2026-12-16T21:07:05.190584+00:00"
+  },
   {
    "source": "SEBI",
    "ref_no": null,
