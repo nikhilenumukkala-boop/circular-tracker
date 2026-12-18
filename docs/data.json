@@ -1,7 +1,15 @@
 {
- "last_updated": "2026-12-18T05:28:19.833018+00:00",
+ "last_updated": "2026-12-18T12:51:33.075345+00:00",
  "errors": {},
  "circulars": [
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "Common Advertisement Code for Specified SEBI Regulated Entities",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
+   "date": "2026-12-18",
+   "first_seen": "2026-12-18T12:51:33.075345+00:00"
+  },
   {
    "source": "SEBI",
    "ref_no": null,
