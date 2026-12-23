@@ -1,7 +1,15 @@
 {
- "last_updated": "2026-12-23T06:05:39.417474+00:00",
+ "last_updated": "2026-12-23T13:53:55.398093+00:00",
  "errors": {},
  "circulars": [
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "Framework for deployment of funds by Clearing Corporations",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
+   "date": "2026-12-23",
+   "first_seen": "2026-12-23T13:53:55.398093+00:00"
+  },
   {
    "source": "RBI",
    "ref_no": "RBI/DOR/2026-27/349",
