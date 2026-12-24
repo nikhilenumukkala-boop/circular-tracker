@@ -1,7 +1,31 @@
 {
- "last_updated": "2026-12-24T06:11:19.315285+00:00",
+ "last_updated": "2026-12-24T13:57:44.488212+00:00",
  "errors": {},
  "circulars": [
+  {
+   "source": "RBI",
+   "ref_no": null,
+   "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13808&Mode=0",
+   "date": null,
+   "first_seen": "2026-12-24T13:57:44.488212+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/DPSS/2026-27/484",
+   "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13807&Mode=0",
+   "date": "2026-12-24",
+   "first_seen": "2026-12-24T13:57:44.488212+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": null,
+   "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13806&Mode=0",
+   "date": null,
+   "first_seen": "2026-12-24T13:57:44.488212+00:00"
+  },
   {
    "source": "SEBI",
    "ref_no": null,
