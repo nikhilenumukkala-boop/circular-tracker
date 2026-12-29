@@ -1,7 +1,95 @@
 {
- "last_updated": "2026-12-29T07:13:18.623138+00:00",
+ "last_updated": "2026-12-29T20:00:07.643210+00:00",
  "errors": {},
  "circulars": [
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "Advertisement Code for Online Bond Platform Providers (OBPPs)",
+   "url": "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/DOR/2026-27/359",
+   "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13818&Mode=0",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/DOR/2026-27/358",
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13817&Mode=0",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/DOR/2026-27/357",
+   "title": "Reserve Bank of India (Regional Rural Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13816&Mode=0",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/DOR/2026-27/356",
+   "title": "Reserve Bank of India (Local Area Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13815&Mode=0",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/DOR/2026-27/355",
+   "title": "Reserve Bank of India (Payments Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13814&Mode=0",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/DOR/2026-27/354",
+   "title": "Reserve Bank of India (Small Finance Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13813&Mode=0",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/DOR/2026-27/353",
+   "title": "Reserve Bank of India (Commercial Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13812&Mode=0",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/352",
+   "title": "Government Sponsored Schemes - Implementation",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13811&Mode=0",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/DOR/2026-27/351",
+   "title": "Reserve Bank of India (Commercial Banks – Undertaking of Financial Services) Fourth Amendment Directions, 2026",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13810&Mode=0",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
+  {
+   "source": "RBI",
+   "ref_no": "RBI/2026-27/350",
+   "title": "Customer Service by Authorised Persons – Cross-border Transactions",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=13809&Mode=0",
+   "date": "2026-12-29",
+   "first_seen": "2026-12-29T20:00:07.643210+00:00"
+  },
   {
    "source": "RBI",
    "ref_no": null,
