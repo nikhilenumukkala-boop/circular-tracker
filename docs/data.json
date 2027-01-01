@@ -1,9 +1,17 @@
 {
- "last_updated": "2027-01-01T06:59:42.932204+00:00",
+ "last_updated": "2027-01-01T19:54:51.593614+00:00",
  "errors": {
-  "RBI": "404 Client Error: Not Found for url: https://www.rbi.org.in/notifications_rss.xml"
+  "RBI": "not well-formed (invalid token): line 1, column 54"
  },
  "circulars": [
+  {
+   "source": "SEBI",
+   "ref_no": null,
+   "title": "Removal of Additional Disclosure Framework",
+   "url": "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
+   "date": "2027-01-01",
+   "first_seen": "2027-01-01T19:54:51.593614+00:00"
+  },
   {
    "source": "SEBI",
    "ref_no": null,
