@@ -1,6 +1,8 @@
 {
- "last_updated": "2026-12-31T19:53:42.401603+00:00",
- "errors": {},
+ "last_updated": "2027-01-01T06:59:42.932204+00:00",
+ "errors": {
+  "RBI": "404 Client Error: Not Found for url: https://www.rbi.org.in/notifications_rss.xml"
+ },
  "circulars": [
   {
    "source": "SEBI",
